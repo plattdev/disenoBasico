@@ -1,0 +1,49 @@
+body{
+    background-image: url("../img/montanapalentina.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    /* los filtros van todos en la misma linea, si no se bloquean entre ellos */
+    backdrop-filter: blur(10px) grayscale(1) brightness(0.8);
+    height : 100vh;
+}
+
+
+
+img{
+    width: 100%;
+    /* no va a haber telefonos más grandes */
+    max-width: 500px;
+    position:relative;
+}
+
+.circulo{
+    width: 150px;
+    height: 150px;
+    /* degradado de blanco a  */
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;;
+
+    /* Posicionamiento interno del texto */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+    /* Tipografía */
+    color: #26A6CD;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: sans-serif;
+    text-transform: uppercase;
+
+    /* Posicionamiento por capas */
+     /* con relative lo subes de capa */
+    position: relative;
+    top:-75px;
+    left: calc(50% - 75px);
+}
+
+
+
